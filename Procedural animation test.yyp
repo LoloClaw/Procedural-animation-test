@@ -42,6 +42,7 @@
     {"id":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"id":{"name":"spr_backround","path":"sprites/spr_backround/spr_backround.yy",},},
     {"id":{"name":"spr_block","path":"sprites/spr_block/spr_block.yy",},},
+    {"id":{"name":"spr_circle_head","path":"sprites/spr_circle_head/spr_circle_head.yy",},},
     {"id":{"name":"spr_circle_test","path":"sprites/spr_circle_test/spr_circle_test.yy",},},
   ],
   "resourceType":"GMProject",
