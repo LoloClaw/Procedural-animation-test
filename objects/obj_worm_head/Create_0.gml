@@ -14,3 +14,7 @@ for (var i = 1; i <= length; i++)
 }
 
 obj_worm_body.parts_list = parts_list;
+
+grv = 0.1;
+vsp = 0;
+hsp = 0;

@@ -1,4 +1,5 @@
 vsp += grv;
+if (place_meeting(x, y + vsp, obj_block)) vsp = 0;
 y += vsp;
 
 var prev_part = parts_list[current_part - 1];
@@ -10,4 +11,4 @@ if (point_distance(x, y, prev_part.x, prev_part.y) > distance)
 	y = prev_part.y + lengthdir_y(distance, prev_dir);
 }
 
-if ( y == yprevious) vsp = 0;
+if (y == yprevious) vsp = 0;
