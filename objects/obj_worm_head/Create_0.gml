@@ -1,4 +1,16 @@
-image_xscale = 1.5;
-image_yscale = 1.5;
+image_xscale = 2;
+image_yscale = 2;
 
-parts_list = [];
+parts_list = [id];
+
+for (var i = 1; i <= length; i++)
+{
+	with (instance_create_layer(x - distance * i, y, layer, obj_worm_body))
+	{
+		other.parts_list[i] = id;
+		current_part = i;
+		distance = other.distance;
+	}
+}
+
+obj_worm_body.parts_list = parts_list;
